@@ -4,6 +4,7 @@
 ***
 
 **Client**
+
 `exports['bixbi_core']:Notify('', 'test message', 5000)`
 
 `TriggerEvent('bixbi_core:Notify', '', 'test message', 5000)`
