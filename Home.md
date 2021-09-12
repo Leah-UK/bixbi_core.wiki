@@ -1,1 +1,3 @@
-Welcome to the bixbi_core wiki!
+Welcome to the Bixbi_Core Wiki!
+
+View pages here for tips on how to use events within the script.
