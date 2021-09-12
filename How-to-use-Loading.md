@@ -6,9 +6,9 @@
 
 **Client**
 
-exports['bixbi_core']:Loading(10000, 'test loading')
+`exports['bixbi_core']:Loading(10000, 'test loading')`
 
-TriggerEvent('bixbi_core:Loading', 10000, 'test loading')
+`TriggerEvent('bixbi_core:Loading', 10000, 'test loading')`
 
 ***
 
